@@ -1,7 +1,7 @@
 {
-  "name": "TrainLab · Cuaderno de campo",
+  "name": "TrainLab — Pizarra y entrenamientos de fútbol",
   "short_name": "TrainLab",
-  "description": "Pizarra táctica, biblioteca de ejercicios y sesiones para entrenadores de fútbol.",
+  "description": "Pizarra táctica, biblioteca de ejercicios, sesiones y gestión de equipos de fútbol.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

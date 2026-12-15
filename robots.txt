@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidperezvelasco.github.io/entrenolab-demo/sitemap.xml
