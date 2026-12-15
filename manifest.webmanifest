@@ -1,85 +1,25 @@
 {
-  "name": "TrainLab",
+  "name": "TrainLab · Cuaderno de campo",
   "short_name": "TrainLab",
-  "description": "Planifica, dibuja y archiva tus entrenamientos.",
+  "description": "Pizarra táctica, biblioteca de ejercicios y sesiones para entrenadores de fútbol.",
   "lang": "es",
-  "start_url": "/inicio",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#f5f6f7",
-  "theme_color": "#c8102e",
+  "background_color": "#f4f2ea",
+  "theme_color": "#0e1f18",
   "icons": [
     {
-      "src": "assets/brand/entrenolab-icon-192.png",
+      "src": "assets/brand/trainlab-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/brand/entrenolab-mark.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    }
-  ],
-  "categories": ["sports", "productivity"],
-  "shortcuts": [
-    {
-      "name": "Sesiones",
-      "short_name": "Sesiones",
-      "url": "/sessions",
-      "icons": [
-        {
-          "src": "assets/brand/entrenolab-icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Asistente IA",
-      "short_name": "IA",
-      "url": "/asistente",
-      "icons": [
-        {
-          "src": "assets/brand/entrenolab-icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Mi club",
-      "short_name": "Club",
-      "url": "/club",
-      "icons": [
-        {
-          "src": "assets/brand/entrenolab-icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    }
-  ],
-  "screenshots": [
-    {
-      "src": "assets/producto/inicio.webp",
-      "sizes": "1280x900",
-      "type": "image/webp",
-      "form_factor": "wide",
-      "label": "Inicio con la semana y avisos"
-    },
-    {
-      "src": "assets/producto/sesiones.webp",
-      "sizes": "1280x900",
-      "type": "image/webp",
-      "form_factor": "wide",
-      "label": "Sesiones y lista"
-    },
-    {
-      "src": "assets/producto/club.webp",
-      "sizes": "1280x900",
-      "type": "image/webp",
-      "form_factor": "wide",
-      "label": "Ficha del club"
+      "src": "assets/brand/trainlab-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }

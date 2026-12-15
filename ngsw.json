@@ -1,0 +1,78 @@
+{
+  "configVersion": 1,
+  "timestamp": 1797347102460,
+  "index": "/entrenolab-demo/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/entrenolab-demo/assets/brand/trainlab-icon-180.png",
+        "/entrenolab-demo/assets/brand/trainlab-icon-192.png",
+        "/entrenolab-demo/assets/brand/trainlab-icon-512.png",
+        "/entrenolab-demo/assets/brand/trainlab-mark.svg",
+        "/entrenolab-demo/chunk-BfqnDwTS.js",
+        "/entrenolab-demo/chunk-BoprdbPG.js",
+        "/entrenolab-demo/chunk-BzNdccwh.js",
+        "/entrenolab-demo/chunk-C7yekjmH.js",
+        "/entrenolab-demo/chunk-CDsxaOJM.js",
+        "/entrenolab-demo/chunk-CZuCN4OP.js",
+        "/entrenolab-demo/chunk-CbAG5WJ4.js",
+        "/entrenolab-demo/chunk-CoNzFJIQ.js",
+        "/entrenolab-demo/chunk-Cy7SQ9h3.js",
+        "/entrenolab-demo/chunk-DWmOMUVg.js",
+        "/entrenolab-demo/chunk-DcnUxyct.js",
+        "/entrenolab-demo/index.html",
+        "/entrenolab-demo/main-IBP2XB52.js",
+        "/entrenolab-demo/manifest.webmanifest",
+        "/entrenolab-demo/styles-WVIRLVUA.css"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/entrenolab-demo/assets/brand/trainlab-icon-180.png": "bec90a85a3332dda492049a0a159a20bf6eeebb3",
+    "/entrenolab-demo/assets/brand/trainlab-icon-192.png": "cb86960b8c4e1e08928f88d6f7173a4f512c055e",
+    "/entrenolab-demo/assets/brand/trainlab-icon-512.png": "50661f398559f761868d097d957c9b80373a78ea",
+    "/entrenolab-demo/assets/brand/trainlab-mark.svg": "7b1b6f99d3e16773f523934edfb191223a2582ee",
+    "/entrenolab-demo/chunk-BfqnDwTS.js": "6cadca2984bfe74b644b421782e087ead860ae4d",
+    "/entrenolab-demo/chunk-BoprdbPG.js": "1c8a720565adfb189f0cfecff5c265bb9267e2a6",
+    "/entrenolab-demo/chunk-BzNdccwh.js": "aaad4b3559cb82f9a0bbb0690c2ebef87ff59a7f",
+    "/entrenolab-demo/chunk-C7yekjmH.js": "d6c8063ffb927e260a52c8d3ff1752bd085ecbac",
+    "/entrenolab-demo/chunk-CDsxaOJM.js": "5b1686e4fdeaa21981a3436cd3e12b67c15bde95",
+    "/entrenolab-demo/chunk-CZuCN4OP.js": "c8d76a9cd41354906f62b7bffff94ffe1d3d2a36",
+    "/entrenolab-demo/chunk-CbAG5WJ4.js": "f6dea384bae4f0363dd8b717393bb2a498776389",
+    "/entrenolab-demo/chunk-CoNzFJIQ.js": "d48b309faa566a1ae1f817250ed071a79f294c96",
+    "/entrenolab-demo/chunk-Cy7SQ9h3.js": "e25abc419a5ece34a7873e34c05ae97bb159b848",
+    "/entrenolab-demo/chunk-DWmOMUVg.js": "225fbd4c5cb8f248470617a27922811384b70579",
+    "/entrenolab-demo/chunk-DcnUxyct.js": "1d2248cb513ba0baf49452e9fc0342f331db4d74",
+    "/entrenolab-demo/index.html": "24fddc7dcde5f5ae6c158dbcc673959abbc01502",
+    "/entrenolab-demo/main-IBP2XB52.js": "8cc8262cd0baea5c774aa3a8aea55fbeb1a19a41",
+    "/entrenolab-demo/manifest.webmanifest": "1fcdbb93a43521294618dd499dd2c8a08702c50c",
+    "/entrenolab-demo/styles-WVIRLVUA.css": "4921eaabca43d41ea603609506c2b245814dfc59"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

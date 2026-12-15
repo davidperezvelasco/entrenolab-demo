@@ -1,1 +1,0 @@
-import{t as l}from"./chunk-Da4-SChG.js";var o={resumen:!0,asistencia:!0,preSesion:!0,ejercicios:!0};var i=[{id:`resumen`,label:`Resumen (objetivo, material y notas)`},{id:`asistencia`,label:`Asistencia y petos`},{id:`preSesion`,label:`Pre-sesión`},{id:`ejercicios`,label:`Bloques de ejercicios`}];function t(s){return l(l({},o),s.sheetBlocks??{})}export{o as n,t as r,i as t};
