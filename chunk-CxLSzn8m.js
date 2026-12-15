@@ -1,0 +1,1 @@
+function u(r,n,t){return`${r} ${r===1?n:t}`}export{u as t};

@@ -1,0 +1,1 @@
+var e={tecnico:`Técnica`,tactico:`Táctica`,fisico:`Física`,porteros:`Porteros`,finalizacion:`Finalización`,posesion:`Posesión`,presion:`Presión`,transicion:`Transición`,"juego-reducido":`Juego reducido`,calentamiento:`Calentamiento`,"vuelta-calma":`Vuelta a la calma`};export{e as t};

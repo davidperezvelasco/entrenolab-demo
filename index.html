@@ -2,12 +2,32 @@
 <html lang="es" data-beasties-container>
   <head>
     <meta charset="utf-8">
-    <title>EntrenoLab</title>
+    <title>TrainLab · Planificación y gestión de clubes de fútbol</title>
     <base href="/entrenolab-demo/">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="EntrenoLab: planifica, dibuja y archiva tus entrenamientos.">
-    <meta name="application-name" content="EntrenoLab">
-    <meta name="theme-color" content="#1d4ed8">
+    <link rel="canonical" href="https://trainlab.app/">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Planifica microciclos, sesiones y pizarra; gestiona asistencias, partidos y disciplina del club. Empieza gratis con un equipo.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="TrainLab">
+    <meta property="og:url" content="https://trainlab.app/">
+    <meta property="og:title" content="TrainLab · Tu club entero, del microciclo al partido">
+    <meta property="og:description" content="Planificación, pizarra, asistencias, partidos y disciplina en una sola app para clubes y entrenadores.">
+    <meta property="og:image" content="https://trainlab.app/assets/brand/trainlab-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="TrainLab: tu club entero, del microciclo al partido">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://trainlab.app/assets/brand/trainlab-og.png">
+    <meta name="twitter:title" content="TrainLab · Tu club entero, del microciclo al partido">
+    <meta name="twitter:description" content="Planificación, pizarra, asistencias, partidos y disciplina en una sola app.">
+    <meta name="application-name" content="TrainLab">
+    <!-- Endurecimiento básico que sí tiene efecto en una app estática. Las cabeceras CSP/HSTS
+         corresponden al servidor y se documentan en docs/seguridad/REVISION.md. -->
+    <meta name="referrer" content="no-referrer">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#c8102e">
     <!-- Marca PROPIA (símbolo vectorial, sin escudo de club). El icono anterior era el
        escudo de un club real: no es licenciable para un producto comercial. -->
     <link rel="icon" type="image/svg+xml" href="assets/brand/entrenolab-mark.svg">
@@ -15,8 +35,76 @@
     <!-- T14 · Manifiesto de la app: nombre y color de producto, con el icono propio. -->
     <link rel="manifest" href="manifest.webmanifest">
     <!-- Iconos de línea y tipografía AUTOALOJADOS (sin Google Fonts). -->
-  <style>:root{--bg:#f5f6f7;--surface:#ffffff;--surface-2:#eceeef;--border:#d7dadd;--border-strong:#b9bdc1;--text:#17191c;--text-muted:#6b7076;--text-faint:#9aa0a6;--accent:#c8102e;--accent-hover:#9f0c22;--accent-soft:#f9e7ea;--danger:#c0392b;--danger-soft:#fbeae8;--success:#1f7a4d;--success-soft:#e8f3ed;--warn:#a16207;--warn-soft:#fdf3e3;--pitch:#2e7d45;--pitch-dark:#276c3c;--pitch-line:#ffffff;--font-base:"Inter", "Segoe UI", system-ui, -apple-system, sans-serif;--radius:4px;--radius-md:6px;--shadow-sm:0 1px 2px rgba(23, 25, 28, .06);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--sidebar-w:232px;--bottom-nav-h:56px}*,*:before,*:after{box-sizing:border-box}html,body{margin:0;padding:0;height:100%}body{font-family:var(--font-base);font-size:14px;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}</style><link rel="stylesheet" href="styles-VWCYKMVZ.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-VWCYKMVZ.css"></noscript></head>
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "TrainLab",
+        "url": "https://trainlab.app/",
+        "applicationCategory": "SportsApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "es",
+        "description": "Planificación de entrenamientos, pizarra táctica animada, catálogo de ejercicios con asistente de sesiones, periodización por microciclos y mesociclos, asistencias, partidos y disciplina para clubes de fútbol.",
+        "featureList": [
+          "Pizarra táctica con campos y material a escala, en PC, tablet y móvil",
+          "Asistente que propone sesiones a partir del catálogo",
+          "Periodización por microciclo, mesociclo y temporada",
+          "Catálogo de ejercicios de fútbol base",
+          "Asistencias, partidos y disciplina del club",
+          "Biblioteca y PDF de sesión"
+        ],
+        "offers": [
+          { "@type": "Offer", "name": "Gratis", "price": "0", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Entrenador", "price": "3.99", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Club", "price": "9.99", "priceCurrency": "EUR" }
+        ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Puedo usar mi suscripción de Claude o ChatGPT?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No como API. Las suscripciones de consumidor no incluyen acceso API para terceros. Puedes conectar una clave oficial o usar la demo local."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuántos clubes puedo crear con una licencia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una licencia incluye un club. Dentro de ese club puedes crear varios equipos y hasta diez entrenadores en el plan Club."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Dónde se guardan los datos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En esta versión, en tu navegador. Puedes exportar un respaldo e importarlo en otro dispositivo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hay aplicación móvil?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TrainLab es una PWA: se instala desde el navegador y funciona sin conexión."
+            }
+          }
+        ]
+      }
+    </script>
+  <style>:root{--bg-app:#f4f6f4;--bg-surface:#ffffff;--bg-subtle:#eef2ef;--border-subtle:#e2e8f0;--border-strong:#cbd5e1;--text-primary:#0f172a;--text-secondary:#475569;--text-muted:#64748b;--action-primary:#2563eb;--action-primary-hover:#1d4ed8;--action-primary-fg:#ffffff;--action-primary-tint:#eff6ff;--brand-pitch:#15803d;--brand-pitch-hover:#166534;--brand-pitch-tint:#ecfdf5;--brand-pitch-border:#bbf7d0;--danger:#dc2626;--danger-hover:#b91c1c;--danger-tint:#fef2f2;--success:#16a34a;--success-tint:#f0fdf4;--warn:#d97706;--warn-tint:#fffbeb;--club-accent:#2563eb;--pitch:#217a3e;--pitch-dark:#1d6e37;--pitch-line:#ffffff;--fs-2xs:.6875rem;--fs-xs:.75rem;--fs-sm:.875rem;--fs-md:1rem;--fs-lg:1.125rem;--fs-xl:1.375rem;--fs-2xl:1.75rem;--fs-3xl:2.25rem;--font-base:"Inter", "Segoe UI", system-ui, -apple-system, sans-serif;--font-display:"Barlow Condensed", "Inter", system-ui, sans-serif;--radius-sm:6px;--radius-md:10px;--radius-lg:14px;--radius-pill:9999px;--shadow-xs:0 1px 2px rgba(15, 23, 42, .05);--shadow-sm:0 2px 8px rgba(15, 23, 42, .07);--shadow-md:0 8px 24px rgba(15, 23, 42, .12);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--control-h-sm:32px;--control-h:36px;--control-h-lg:44px;--field-font:16px;--label-font:13px;--sidebar-w:244px;--mobile-header-h:56px;--bottom-nav-h:56px;--bg:var(--bg-app);--surface:var(--bg-surface);--surface-2:var(--bg-subtle);--border:var(--border-subtle);--text:var(--text-primary);--text-faint:var(--text-muted);--accent:var(--action-primary);--accent-hover:var(--action-primary-hover);--accent-soft:var(--action-primary-tint);--danger-soft:var(--danger-tint);--success-soft:var(--success-tint);--warn-soft:var(--warn-tint);--radius:var(--radius-sm);--shadow-card:var(--shadow-sm);--type-sm:14px;--type-md:16px;--type-lg:24px}*,*:before,*:after{box-sizing:border-box}html,body{margin:0;padding:0;height:100%}body{font-family:var(--font-base);font-size:14px;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}</style><link rel="stylesheet" href="styles-JY4BYWAJ.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-JY4BYWAJ.css"></noscript></head>
   <body>
     <app-root></app-root>
-  <link rel="modulepreload" href="chunk-BGY97E_T.js"><link rel="modulepreload" href="chunk-D8uUEYJj.js"><link rel="modulepreload" href="chunk-Bx0oeIuq.js"><link rel="modulepreload" href="chunk-CJfRVHe0.js"><link rel="modulepreload" href="chunk-D6Odj2Xt.js"><link rel="modulepreload" href="chunk-C9gHlvkE.js"><link rel="modulepreload" href="chunk-BHI86wkc.js"><script src="main-O3GNQXFC.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
+  <link rel="modulepreload" href="chunk-Da4-SChG.js"><link rel="modulepreload" href="chunk-pWxCGgRt.js"><link rel="modulepreload" href="chunk-DI00AZJx.js"><link rel="modulepreload" href="chunk-CM70Ijqt.js"><link rel="modulepreload" href="chunk-CJfRVHe0.js"><link rel="modulepreload" href="chunk-Bk5_I-67.js"><link rel="modulepreload" href="chunk-1AjFqPyG.js"><link rel="modulepreload" href="chunk-Db-dH2Jw.js"><link rel="modulepreload" href="chunk-DI8rC__P.js"><script src="main-XNUYGQVK.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
 </html>
